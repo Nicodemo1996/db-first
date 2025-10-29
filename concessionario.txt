@@ -1,0 +1,42 @@
+
+DATABASE: Concessionario
+
+TABELLA: Auto_Usate
+
+ID -- INT -- NOT NULL, UNIQUE, AUTO_INCREMENT -- PRIMARY KEY  
+
+
+NOME_AUTO -- VARCHAR(30) -- NOT NULL  
+
+
+MODELLO -- VARCHAR(30) -- NULL / NOT NULL (in base alla disponibilità del dato)  
+
+
+ALIMENTAZIONE -- VARCHAR(20) -- NOT NULL  
+→ Tipo di carburante (benzina, diesel, elettrica, ibrida, GPL, metano).
+
+MARCA -- VARCHAR(40) -- NOT NULL  
+
+
+ANNO_IMMATRICOLAZIONE -- YEAR -- NOT NULL  
+
+
+CHILOMETRAGGIO -- INT -- NOT NULL  
+
+
+STATO_VEICOLO -- VARCHAR(50) -- NOT NULL  
+
+
+PREZZO -- DECIMAL(8,2) -- NOT NULL  
+
+
+VENDUTA -- TINYINT -- NOT NULL  
+
+
+DATA_VENDITA -- DATE -- NULL  
+
+
+TARGA -- CHAR(7) -- NULL  
+
+
+NOTE -- TEXT -- NULL 
